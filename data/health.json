@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-11-28T17:47:27.531533+00:00",
+  "generado_en": "2026-11-29T02:37:02.437133+00:00",
   "fails": 8,
-  "warns": 1,
+  "warns": 0,
   "detalle": [
     {
       "nivel": "OK",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 0.5 h (193 snapshots)"
+      "mensaje": "última captura hace 0.7 h (194 snapshots)"
     },
     {
       "nivel": "INFO",
@@ -16,17 +16,17 @@
     {
       "nivel": "OK",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 0.3 h (160 snapshots)"
+      "mensaje": "última captura hace 0.5 h (161 snapshots)"
     },
     {
       "nivel": "INFO",
       "fuente": "SHN alturas",
-      "mensaje": "observación más reciente hace 1.0 h"
+      "mensaje": "observación más reciente hace 0.9 h"
     },
     {
       "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 28/11 12z, init hace 5.8 h"
+      "mensaje": "ciclo completo más nuevo: 28/11 18z, init hace 8.6 h"
     },
     {
       "nivel": "OK",
@@ -76,17 +76,17 @@
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 18.9 h (144 snapshots)"
+      "mensaje": "comparacion.json generado hace 4.8 h (148 snapshots)"
     },
     {
-      "nivel": "WARN",
+      "nivel": "OK",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 5.5 h (emisión 2026-11-28T09:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 1.0 h (emisión 2026-11-28T22:00:00 ART)"
     },
     {
       "nivel": "INFO",
       "fuente": "Emisión capa",
-      "mensaje": "3 emisiones en las últimas 24 h (esperadas ~24)"
+      "mensaje": "4 emisiones en las últimas 24 h (esperadas ~24)"
     }
   ]
 }
