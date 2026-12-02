@@ -1,12 +1,17 @@
 {
-  "generado_en": "2026-11-30T22:52:57.814629+00:00",
-  "fails": 8,
-  "warns": 0,
+  "generado_en": "2026-12-02T07:14:14.993477+00:00",
+  "fails": 9,
+  "warns": 3,
   "detalle": [
     {
       "nivel": "OK",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 1.1 h (197 snapshots)"
+      "mensaje": "última captura hace 1.0 h (199 snapshots)"
+    },
+    {
+      "nivel": "WARN",
+      "fuente": "SHN pronóstico",
+      "mensaje": "el último snapshot trae 0 puertos (esperados 4)"
     },
     {
       "nivel": "INFO",
@@ -16,22 +21,22 @@
     {
       "nivel": "OK",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 0.3 h (164 snapshots)"
+      "mensaje": "última captura hace 0.3 h (166 snapshots)"
     },
     {
-      "nivel": "INFO",
+      "nivel": "WARN",
       "fuente": "SHN alturas",
-      "mensaje": "observación más reciente hace 1.1 h"
+      "mensaje": "el último snapshot trae 0 estaciones (esperadas 11)"
     },
     {
       "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 30/11 12z, init hace 10.9 h"
+      "mensaje": "ciclo completo más nuevo: 02/12 00z, init hace 7.2 h"
     },
     {
-      "nivel": "OK",
+      "nivel": "WARN",
       "fuente": "Viento SMN",
-      "mensaje": "7/7 ciclos completos en las últimas 48 h"
+      "mensaje": "6/7 ciclos completos en las últimas 48 h — faltan: 01/12 18z"
     },
     {
       "nivel": "FAIL",
@@ -76,17 +81,17 @@
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 25.0 h (151 snapshots)"
+      "mensaje": "comparacion.json generado hace 26.3 h (154 snapshots)"
     },
     {
-      "nivel": "OK",
+      "nivel": "FAIL",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 0.5 h (emisión 2026-11-30T19:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 32.8 h (emisión 2026-11-30T19:00:00 ART)"
     },
     {
       "nivel": "INFO",
       "fuente": "Emisión capa",
-      "mensaje": "3 emisiones en las últimas 24 h (esperadas ~24)"
+      "mensaje": "0 emisiones en las últimas 24 h (esperadas ~24)"
     }
   ]
 }
