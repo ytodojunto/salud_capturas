@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-12-11T02:52:21.735126+00:00",
+  "generado_en": "2026-12-12T02:49:08.753406+00:00",
   "fails": 9,
-  "warns": 3,
+  "warns": 4,
   "detalle": [
     {
       "nivel": "OK",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 0.7 h (216 snapshots)"
+      "mensaje": "última captura hace 0.8 h (219 snapshots)"
     },
     {
       "nivel": "WARN",
@@ -21,22 +21,27 @@
     {
       "nivel": "OK",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 0.3 h (183 snapshots)"
+      "mensaje": "última captura hace 0.4 h (186 snapshots)"
     },
     {
       "nivel": "WARN",
       "fuente": "SHN alturas",
-      "mensaje": "el último snapshot trae 0 estaciones (esperadas 11)"
+      "mensaje": "La Plata: solo 20% de las 240 h de la ventana"
     },
     {
-      "nivel": "OK",
-      "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 10/12 18z, init hace 8.9 h"
+      "nivel": "INFO",
+      "fuente": "SHN alturas",
+      "mensaje": "observación más reciente hace 0.6 h"
     },
     {
       "nivel": "WARN",
       "fuente": "Viento SMN",
-      "mensaje": "6/7 ciclos completos en las últimas 48 h — faltan: 09/12 06z"
+      "mensaje": "ciclo completo más nuevo: 11/12 12z, init hace 14.8 h"
+    },
+    {
+      "nivel": "WARN",
+      "fuente": "Viento SMN",
+      "mensaje": "6/7 ciclos completos en las últimas 48 h — faltan: 11/12 18z"
     },
     {
       "nivel": "FAIL",
@@ -81,17 +86,22 @@
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 21.7 h (173 snapshots)"
+      "mensaje": "comparacion.json generado hace 19.6 h (174 snapshots)"
     },
     {
       "nivel": "FAIL",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 244.4 h (emisión 2026-11-30T19:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 23.1 h (emisión 2026-12-11T00:00:00 ART)"
     },
     {
       "nivel": "INFO",
       "fuente": "Emisión capa",
-      "mensaje": "0 emisiones en las últimas 24 h (esperadas ~24)"
+      "mensaje": "la última emisión usó las capturas del repo (falló la descarga del observado en vivo)"
+    },
+    {
+      "nivel": "INFO",
+      "fuente": "Emisión capa",
+      "mensaje": "1 emisiones en las últimas 24 h (esperadas ~24)"
     }
   ]
 }
