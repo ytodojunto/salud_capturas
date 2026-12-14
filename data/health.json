@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-12-13T01:32:25.871503+00:00",
-  "fails": 10,
-  "warns": 2,
+  "generado_en": "2026-12-14T01:19:31.360817+00:00",
+  "fails": 9,
+  "warns": 3,
   "detalle": [
     {
       "nivel": "OK",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 0.8 h (221 snapshots)"
+      "mensaje": "última captura hace 1.0 h (223 snapshots)"
     },
     {
       "nivel": "WARN",
@@ -21,32 +21,22 @@
     {
       "nivel": "OK",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 0.4 h (189 snapshots)"
-    },
-    {
-      "nivel": "WARN",
-      "fuente": "SHN alturas",
-      "mensaje": "La Plata: solo 58% de las 240 h de la ventana"
-    },
-    {
-      "nivel": "FAIL",
-      "fuente": "SHN alturas",
-      "mensaje": "Martín García: última observación hace 33 h"
+      "mensaje": "última captura hace 0.4 h (193 snapshots)"
     },
     {
       "nivel": "INFO",
       "fuente": "SHN alturas",
-      "mensaje": "observación más reciente hace 0.5 h"
+      "mensaje": "observación más reciente hace 0.6 h"
     },
     {
-      "nivel": "OK",
+      "nivel": "WARN",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 12/12 18z, init hace 7.5 h"
+      "mensaje": "ciclo completo más nuevo: 13/12 12z, init hace 13.3 h"
     },
     {
-      "nivel": "OK",
+      "nivel": "WARN",
       "fuente": "Viento SMN",
-      "mensaje": "7/7 ciclos completos en las últimas 48 h"
+      "mensaje": "6/7 ciclos completos en las últimas 48 h — faltan: 13/12 18z"
     },
     {
       "nivel": "FAIL",
@@ -91,12 +81,12 @@
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 18.4 h (176 snapshots)"
+      "mensaje": "comparacion.json generado hace 19.6 h (177 snapshots)"
     },
     {
       "nivel": "FAIL",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 45.9 h (emisión 2026-12-11T00:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 22.9 h (emisión 2026-12-12T23:00:00 ART)"
     },
     {
       "nivel": "INFO",
@@ -106,7 +96,7 @@
     {
       "nivel": "INFO",
       "fuente": "Emisión capa",
-      "mensaje": "0 emisiones en las últimas 24 h (esperadas ~24)"
+      "mensaje": "1 emisiones en las últimas 24 h (esperadas ~24)"
     }
   ]
 }
