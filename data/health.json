@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-12-14T01:19:31.360817+00:00",
-  "fails": 9,
+  "generado_en": "2026-12-15T07:01:14.844716+00:00",
+  "fails": 8,
   "warns": 3,
   "detalle": [
     {
       "nivel": "OK",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 1.0 h (223 snapshots)"
+      "mensaje": "última captura hace 1.2 h (225 snapshots)"
     },
     {
       "nivel": "WARN",
@@ -21,22 +21,22 @@
     {
       "nivel": "OK",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 0.4 h (193 snapshots)"
+      "mensaje": "última captura hace 0.4 h (197 snapshots)"
     },
     {
       "nivel": "INFO",
       "fuente": "SHN alturas",
-      "mensaje": "observación más reciente hace 0.6 h"
+      "mensaje": "observación más reciente hace 0.5 h"
     },
     {
       "nivel": "WARN",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 13/12 12z, init hace 13.3 h"
+      "mensaje": "ciclo completo más nuevo: 14/12 18z, init hace 13.0 h"
     },
     {
       "nivel": "WARN",
       "fuente": "Viento SMN",
-      "mensaje": "6/7 ciclos completos en las últimas 48 h — faltan: 13/12 18z"
+      "mensaje": "6/7 ciclos completos en las últimas 48 h — faltan: 15/12 00z"
     },
     {
       "nivel": "FAIL",
@@ -61,11 +61,6 @@
     {
       "nivel": "FAIL",
       "fuente": "CARP",
-      "mensaje": "conchillas_tide: no se pudo leer (HTTPError)"
-    },
-    {
-      "nivel": "FAIL",
-      "fuente": "CARP",
       "mensaje": "conchillas_wind: no se pudo leer (HTTPError)"
     },
     {
@@ -81,12 +76,12 @@
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 19.6 h (177 snapshots)"
+      "mensaje": "comparacion.json generado hace 25.7 h (179 snapshots)"
     },
     {
       "nivel": "FAIL",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 22.9 h (emisión 2026-12-12T23:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 24.2 h (emisión 2026-12-14T03:00:00 ART)"
     },
     {
       "nivel": "INFO",
@@ -96,7 +91,7 @@
     {
       "nivel": "INFO",
       "fuente": "Emisión capa",
-      "mensaje": "1 emisiones en las últimas 24 h (esperadas ~24)"
+      "mensaje": "0 emisiones en las últimas 24 h (esperadas ~24)"
     }
   ]
 }
