@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-12-16T19:38:00.008507+00:00",
-  "fails": 7,
-  "warns": 2,
+  "generado_en": "2026-12-17T01:54:33.106153+00:00",
+  "fails": 4,
+  "warns": 3,
   "detalle": [
     {
       "nivel": "FAIL",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 28.3 h (226 snapshots)"
+      "mensaje": "última captura hace 34.6 h (226 snapshots)"
     },
     {
       "nivel": "WARN",
@@ -26,7 +26,7 @@
     {
       "nivel": "OK",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 0.2 h (205 snapshots)"
+      "mensaje": "última captura hace 0.1 h (207 snapshots)"
     },
     {
       "nivel": "INFO",
@@ -34,19 +34,19 @@
       "mensaje": "observación más reciente hace 0.4 h"
     },
     {
-      "nivel": "FAIL",
+      "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 16/12 00z, init hace 19.6 h"
+      "mensaje": "ciclo completo más nuevo: 16/12 18z, init hace 7.9 h"
     },
     {
-      "nivel": "FAIL",
+      "nivel": "WARN",
       "fuente": "Viento SMN",
-      "mensaje": "5/7 ciclos completos en las últimas 48 h — faltan: 16/12 06z, 16/12 12z"
+      "mensaje": "6/7 ciclos completos en las últimas 48 h — faltan: 16/12 06z"
     },
     {
       "nivel": "OK",
       "fuente": "CARP",
-      "mensaje": "norden_tide: último dato hace 1.8 días"
+      "mensaje": "norden_tide: último dato hace 2.1 días"
     },
     {
       "nivel": "FAIL",
@@ -56,7 +56,7 @@
     {
       "nivel": "FAIL",
       "fuente": "CARP",
-      "mensaje": "carmelo_tide: último dato hace 6.3 días"
+      "mensaje": "carmelo_tide: último dato hace 6.6 días"
     },
     {
       "nivel": "FAIL",
@@ -66,12 +66,12 @@
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 12.5 h (182 snapshots)"
+      "mensaje": "comparacion.json generado hace 3.6 h (183 snapshots)"
     },
     {
-      "nivel": "FAIL",
+      "nivel": "OK",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 9.5 h (emisión 2026-12-16T07:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 0.5 h (emisión 2026-12-16T22:00:00 ART)"
     },
     {
       "nivel": "INFO",
@@ -81,7 +81,7 @@
     {
       "nivel": "INFO",
       "fuente": "Emisión capa",
-      "mensaje": "1 emisiones en las últimas 24 h (esperadas ~24)"
+      "mensaje": "3 emisiones en las últimas 24 h (esperadas ~24)"
     }
   ]
 }
