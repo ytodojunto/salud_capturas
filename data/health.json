@@ -1,17 +1,17 @@
 {
-  "generado_en": "2026-12-17T01:54:33.106153+00:00",
+  "generado_en": "2026-12-17T16:01:25.176310+00:00",
   "fails": 4,
   "warns": 3,
   "detalle": [
     {
       "nivel": "FAIL",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 34.6 h (226 snapshots)"
+      "mensaje": "última captura hace 48.7 h (226 snapshots)"
     },
     {
       "nivel": "WARN",
       "fuente": "SHN pronóstico",
-      "mensaje": "solo 2 snapshots en las últimas 48 h (esperados ~4)"
+      "mensaje": "solo 0 snapshots en las últimas 48 h (esperados ~4)"
     },
     {
       "nivel": "WARN",
@@ -26,17 +26,17 @@
     {
       "nivel": "OK",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 0.1 h (207 snapshots)"
+      "mensaje": "última captura hace 0.2 h (209 snapshots)"
     },
     {
       "nivel": "INFO",
       "fuente": "SHN alturas",
-      "mensaje": "observación más reciente hace 0.4 h"
+      "mensaje": "observación más reciente hace 0.3 h"
     },
     {
       "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 16/12 18z, init hace 7.9 h"
+      "mensaje": "ciclo completo más nuevo: 17/12 12z, init hace 4.0 h"
     },
     {
       "nivel": "WARN",
@@ -46,7 +46,7 @@
     {
       "nivel": "OK",
       "fuente": "CARP",
-      "mensaje": "norden_tide: último dato hace 2.1 días"
+      "mensaje": "norden_tide: último dato hace 0.7 días"
     },
     {
       "nivel": "FAIL",
@@ -56,7 +56,7 @@
     {
       "nivel": "FAIL",
       "fuente": "CARP",
-      "mensaje": "carmelo_tide: último dato hace 6.6 días"
+      "mensaje": "carmelo_tide: último dato hace 7.2 días"
     },
     {
       "nivel": "FAIL",
@@ -66,12 +66,12 @@
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 3.6 h (183 snapshots)"
+      "mensaje": "comparacion.json generado hace 17.7 h (183 snapshots)"
     },
     {
       "nivel": "OK",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 0.5 h (emisión 2026-12-16T22:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 1.3 h (emisión 2026-12-17T11:00:00 ART)"
     },
     {
       "nivel": "INFO",
