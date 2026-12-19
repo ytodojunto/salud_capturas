@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-12-19T15:09:57.945389+00:00",
+  "generado_en": "2026-12-19T23:59:28.668381+00:00",
   "fails": 1,
   "warns": 4,
   "detalle": [
     {
       "nivel": "FAIL",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 95.9 h (226 snapshots)"
+      "mensaje": "última captura hace 104.7 h (226 snapshots)"
     },
     {
       "nivel": "WARN",
@@ -26,17 +26,17 @@
     {
       "nivel": "OK",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 0.2 h (217 snapshots)"
-    },
-    {
-      "nivel": "INFO",
-      "fuente": "SHN alturas",
-      "mensaje": "observación más reciente hace 0.4 h"
+      "mensaje": "última captura hace 0.1 h (219 snapshots)"
     },
     {
       "nivel": "WARN",
+      "fuente": "SHN alturas",
+      "mensaje": "el último snapshot trae 0 estaciones (esperadas 11)"
+    },
+    {
+      "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 19/12 00z, init hace 15.2 h"
+      "mensaje": "ciclo completo más nuevo: 19/12 18z, init hace 6.0 h"
     },
     {
       "nivel": "WARN",
@@ -46,17 +46,17 @@
     {
       "nivel": "OK",
       "fuente": "CARP",
-      "mensaje": "norden_tide: último dato hace 0.6 días"
+      "mensaje": "norden_tide: último dato hace 1.0 días"
     },
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 20.0 h (191 snapshots)"
+      "mensaje": "comparacion.json generado hace 5.3 h (196 snapshots)"
     },
     {
       "nivel": "OK",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 0.6 h (emisión 2026-12-19T11:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 2.2 h (emisión 2026-12-19T18:00:00 ART)"
     },
     {
       "nivel": "INFO",
@@ -66,7 +66,7 @@
     {
       "nivel": "INFO",
       "fuente": "Emisión capa",
-      "mensaje": "3 emisiones en las últimas 24 h (esperadas ~24)"
+      "mensaje": "4 emisiones en las últimas 24 h (esperadas ~24)"
     }
   ]
 }
