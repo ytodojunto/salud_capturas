@@ -1,17 +1,17 @@
 {
-  "generado_en": "2026-12-24T01:52:06.673237+00:00",
+  "generado_en": "2026-12-24T16:49:59.406400+00:00",
   "fails": 0,
   "warns": 2,
   "detalle": [
     {
       "nivel": "OK",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 0.6 h (227 snapshots)"
+      "mensaje": "última captura hace 0.8 h (228 snapshots)"
     },
     {
       "nivel": "WARN",
       "fuente": "SHN pronóstico",
-      "mensaje": "solo 1 snapshots en las últimas 48 h (esperados ~4)"
+      "mensaje": "solo 2 snapshots en las últimas 48 h (esperados ~4)"
     },
     {
       "nivel": "WARN",
@@ -26,7 +26,7 @@
     {
       "nivel": "OK",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 0.4 h (235 snapshots)"
+      "mensaje": "última captura hace 0.3 h (237 snapshots)"
     },
     {
       "nivel": "INFO",
@@ -36,7 +36,7 @@
     {
       "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 23/12 18z, init hace 7.9 h"
+      "mensaje": "ciclo completo más nuevo: 24/12 06z, init hace 10.8 h"
     },
     {
       "nivel": "OK",
@@ -46,17 +46,17 @@
     {
       "nivel": "OK",
       "fuente": "CARP",
-      "mensaje": "norden_tide: último dato hace 1.1 días"
+      "mensaje": "norden_tide: último dato hace 0.7 días"
     },
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 5.8 h (213 snapshots)"
+      "mensaje": "comparacion.json generado hace 20.7 h (213 snapshots)"
     },
     {
       "nivel": "OK",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 0.5 h (emisión 2026-12-23T22:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 1.5 h (emisión 2026-12-24T12:00:00 ART)"
     },
     {
       "nivel": "INFO",
