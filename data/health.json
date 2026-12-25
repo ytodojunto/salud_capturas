@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-12-25T01:46:17.792113+00:00",
-  "fails": 0,
+  "generado_en": "2026-12-25T16:50:04.503618+00:00",
+  "fails": 6,
   "warns": 1,
   "detalle": [
     {
       "nivel": "OK",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 0.6 h (229 snapshots)"
+      "mensaje": "última captura hace 0.8 h (230 snapshots)"
     },
     {
       "nivel": "WARN",
@@ -19,19 +19,14 @@
       "mensaje": "correccion_interior/exterior son null en TODOS los snapshots (parser o campo ausente)"
     },
     {
-      "nivel": "OK",
-      "fuente": "SHN alturas",
-      "mensaje": "última captura hace 0.4 h (239 snapshots)"
-    },
-    {
-      "nivel": "INFO",
-      "fuente": "SHN alturas",
-      "mensaje": "observación más reciente hace 0.5 h"
+      "nivel": "FAIL",
+      "fuente": "chequear_shn_alturas",
+      "mensaje": "el chequeo mismo falló: HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/ytodojunto/SHN_captura_pronosticos/main/data/historico_alturas.jsonl"
     },
     {
       "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 24/12 18z, init hace 7.8 h"
+      "mensaje": "ciclo completo más nuevo: 25/12 06z, init hace 10.8 h"
     },
     {
       "nivel": "OK",
@@ -41,27 +36,32 @@
     {
       "nivel": "OK",
       "fuente": "CARP",
-      "mensaje": "norden_tide: último dato hace 1.1 días"
+      "mensaje": "norden_tide: último dato hace 1.7 días"
     },
     {
-      "nivel": "OK",
+      "nivel": "FAIL",
+      "fuente": "CARP",
+      "mensaje": "conchillas_wind: no se pudo leer (HTTPError)"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "CARP",
+      "mensaje": "carmelo_tide: no se pudo leer (HTTPError)"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "CARP",
+      "mensaje": "carmelo_wind: no se pudo leer (HTTPError)"
+    },
+    {
+      "nivel": "FAIL",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 5.6 h (217 snapshots)"
+      "mensaje": "comparacion.json no legible (HTTPError)"
     },
     {
-      "nivel": "OK",
+      "nivel": "FAIL",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 0.8 h (emisión 2026-12-24T21:00:00 ART)"
-    },
-    {
-      "nivel": "INFO",
-      "fuente": "Emisión capa",
-      "mensaje": "la última emisión usó las capturas del repo (falló la descarga del observado en vivo)"
-    },
-    {
-      "nivel": "INFO",
-      "fuente": "Emisión capa",
-      "mensaje": "3 emisiones en las últimas 24 h (esperadas ~24)"
+      "mensaje": "pronostico_actual.json no legible (HTTPError)"
     }
   ]
 }
