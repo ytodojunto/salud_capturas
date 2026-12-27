@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-12-26T15:52:51.350753+00:00",
+  "generado_en": "2026-12-27T01:00:58.926224+00:00",
   "fails": 0,
-  "warns": 3,
+  "warns": 10,
   "detalle": [
     {
       "nivel": "OK",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 0.5 h (232 snapshots)"
+      "mensaje": "última captura hace 0.6 h (233 snapshots)"
     },
     {
       "nivel": "WARN",
@@ -21,17 +21,17 @@
     {
       "nivel": "OK",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 0.2 h (245 snapshots)"
+      "mensaje": "última captura hace 0.2 h (247 snapshots)"
     },
     {
       "nivel": "INFO",
       "fuente": "SHN alturas",
-      "mensaje": "observación más reciente hace 0.4 h"
+      "mensaje": "observación más reciente hace 0.3 h"
     },
     {
-      "nivel": "WARN",
+      "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 26/12 00z, init hace 15.9 h"
+      "mensaje": "ciclo completo más nuevo: 26/12 18z, init hace 7.0 h"
     },
     {
       "nivel": "WARN",
@@ -39,19 +39,54 @@
       "mensaje": "6/7 ciclos completos en las últimas 48 h — faltan: 26/12 06z"
     },
     {
-      "nivel": "OK",
+      "nivel": "WARN",
       "fuente": "CARP",
-      "mensaje": "norden_tide: último dato hace 2.7 días"
+      "mensaje": "norden_tide: último dato hace 3.0 días"
+    },
+    {
+      "nivel": "WARN",
+      "fuente": "CARP",
+      "mensaje": "norden_wind: último dato hace 3.1 días"
+    },
+    {
+      "nivel": "WARN",
+      "fuente": "CARP",
+      "mensaje": "colonia_tide: último dato hace 3.0 días"
+    },
+    {
+      "nivel": "WARN",
+      "fuente": "CARP",
+      "mensaje": "colonia_wind: último dato hace 3.0 días"
+    },
+    {
+      "nivel": "WARN",
+      "fuente": "CARP",
+      "mensaje": "conchillas_tide: último dato hace 3.0 días"
+    },
+    {
+      "nivel": "WARN",
+      "fuente": "CARP",
+      "mensaje": "conchillas_wind: último dato hace 3.0 días"
+    },
+    {
+      "nivel": "WARN",
+      "fuente": "CARP",
+      "mensaje": "carmelo_tide: último dato hace 3.0 días"
+    },
+    {
+      "nivel": "WARN",
+      "fuente": "CARP",
+      "mensaje": "carmelo_wind: último dato hace 3.1 días"
     },
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 19.8 h (221 snapshots)"
+      "mensaje": "comparacion.json generado hace 6.0 h (225 snapshots)"
     },
     {
       "nivel": "OK",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 2.0 h (emisión 2026-12-26T10:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 2.6 h (emisión 2026-12-26T19:00:00 ART)"
     },
     {
       "nivel": "INFO",
