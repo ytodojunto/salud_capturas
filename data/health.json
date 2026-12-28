@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-12-27T16:36:28.582680+00:00",
-  "fails": 1,
-  "warns": 3,
+  "generado_en": "2026-12-28T01:40:36.891029+00:00",
+  "fails": 0,
+  "warns": 2,
   "detalle": [
     {
       "nivel": "OK",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 0.8 h (234 snapshots)"
+      "mensaje": "última captura hace 0.9 h (235 snapshots)"
     },
     {
       "nivel": "WARN",
@@ -21,17 +21,17 @@
     {
       "nivel": "OK",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 0.4 h (249 snapshots)"
+      "mensaje": "última captura hace 0.6 h (251 snapshots)"
     },
     {
       "nivel": "INFO",
       "fuente": "SHN alturas",
-      "mensaje": "observación más reciente hace 0.6 h"
+      "mensaje": "observación más reciente hace 0.7 h"
     },
     {
       "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 27/12 12z, init hace 4.6 h"
+      "mensaje": "ciclo completo más nuevo: 27/12 18z, init hace 7.7 h"
     },
     {
       "nivel": "WARN",
@@ -41,22 +41,17 @@
     {
       "nivel": "OK",
       "fuente": "CARP",
-      "mensaje": "norden_tide: último dato hace 0.7 días"
-    },
-    {
-      "nivel": "FAIL",
-      "fuente": "CARP",
-      "mensaje": "carmelo_wind: no se pudo leer (HTTPError)"
+      "mensaje": "norden_tide: último dato hace 1.1 días"
     },
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 21.6 h (225 snapshots)"
+      "mensaje": "comparacion.json generado hace 6.6 h (230 snapshots)"
     },
     {
       "nivel": "OK",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 0.9 h (emisión 2026-12-27T12:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 1.6 h (emisión 2026-12-27T21:00:00 ART)"
     },
     {
       "nivel": "INFO",
@@ -64,9 +59,9 @@
       "mensaje": "la última emisión usó las capturas del repo (falló la descarga del observado en vivo)"
     },
     {
-      "nivel": "WARN",
+      "nivel": "INFO",
       "fuente": "Emisión capa",
-      "mensaje": "no pude contar las emisiones de 24 h (HTTPError)"
+      "mensaje": "4 emisiones en las últimas 24 h (esperadas ~24)"
     }
   ]
 }
