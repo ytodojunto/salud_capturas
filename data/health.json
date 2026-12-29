@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-12-29T03:58:36.292438+00:00",
-  "fails": 1,
-  "warns": 2,
+  "generado_en": "2026-12-29T17:31:05.997006+00:00",
+  "fails": 15,
+  "warns": 1,
   "detalle": [
     {
       "nivel": "OK",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 0.5 h (237 snapshots)"
+      "mensaje": "última captura hace 0.7 h (238 snapshots)"
     },
     {
       "nivel": "WARN",
@@ -19,19 +19,84 @@
       "mensaje": "correccion_interior/exterior son null en TODOS los snapshots (parser o campo ausente)"
     },
     {
-      "nivel": "WARN",
+      "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 26.9 h (251 snapshots)"
+      "mensaje": "última captura hace 40.4 h (251 snapshots)"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "Atalaya: última observación hace 41 h"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "Buenos Aires: última observación hace 41 h"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "La Plata: última observación hace 41 h"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "Mar del Plata: última observación hace 41 h"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "Martín García: última observación hace 41 h"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "Oyarvide: última observación hace 41 h"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "Pilote Norden: última observación hace 41 h"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "Puerto Belgrano: última observación hace 41 h"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "Punta Loyola: última observación hace 41 h"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "San Antonio Este: última observación hace 41 h"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "San Clemente: última observación hace 41 h"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "San Fernando: última observación hace 41 h"
+    },
+    {
+      "nivel": "FAIL",
+      "fuente": "SHN alturas",
+      "mensaje": "Ushuaia: última observación hace 41 h"
     },
     {
       "nivel": "INFO",
       "fuente": "SHN alturas",
-      "mensaje": "observación más reciente hace 27.0 h"
+      "mensaje": "observación más reciente hace 40.5 h"
     },
     {
       "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 29/12 00z, init hace 4.0 h"
+      "mensaje": "ciclo completo más nuevo: 29/12 06z, init hace 11.5 h"
     },
     {
       "nivel": "OK",
@@ -41,17 +106,17 @@
     {
       "nivel": "OK",
       "fuente": "CARP",
-      "mensaje": "norden_tide: último dato hace 1.2 días"
+      "mensaje": "norden_tide: último dato hace 0.7 días"
     },
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 4.1 h (234 snapshots)"
+      "mensaje": "comparacion.json generado hace 17.6 h (234 snapshots)"
     },
     {
       "nivel": "FAIL",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 21.8 h (emisión 2026-12-28T03:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 35.4 h (emisión 2026-12-28T03:00:00 ART)"
     },
     {
       "nivel": "INFO",
@@ -61,7 +126,7 @@
     {
       "nivel": "INFO",
       "fuente": "Emisión capa",
-      "mensaje": "1 emisiones en las últimas 24 h (esperadas ~24)"
+      "mensaje": "0 emisiones en las últimas 24 h (esperadas ~24)"
     }
   ]
 }
