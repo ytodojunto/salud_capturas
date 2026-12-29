@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-12-28T20:17:55.088639+00:00",
+  "generado_en": "2026-12-29T03:58:36.292438+00:00",
   "fails": 1,
-  "warns": 4,
+  "warns": 2,
   "detalle": [
     {
       "nivel": "OK",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 0.7 h (236 snapshots)"
+      "mensaje": "última captura hace 0.5 h (237 snapshots)"
     },
     {
       "nivel": "WARN",
@@ -21,37 +21,37 @@
     {
       "nivel": "WARN",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 19.2 h (251 snapshots)"
+      "mensaje": "última captura hace 26.9 h (251 snapshots)"
     },
     {
       "nivel": "INFO",
       "fuente": "SHN alturas",
-      "mensaje": "observación más reciente hace 19.3 h"
+      "mensaje": "observación más reciente hace 27.0 h"
     },
     {
-      "nivel": "WARN",
+      "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 28/12 06z, init hace 14.3 h"
+      "mensaje": "ciclo completo más nuevo: 29/12 00z, init hace 4.0 h"
     },
     {
-      "nivel": "WARN",
+      "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "6/7 ciclos completos en las últimas 48 h — faltan: 28/12 12z"
+      "mensaje": "7/7 ciclos completos en las últimas 48 h"
     },
     {
       "nivel": "OK",
       "fuente": "CARP",
-      "mensaje": "norden_tide: último dato hace 0.9 días"
+      "mensaje": "norden_tide: último dato hace 1.2 días"
     },
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 25.3 h (230 snapshots)"
+      "mensaje": "comparacion.json generado hace 4.1 h (234 snapshots)"
     },
     {
       "nivel": "FAIL",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 14.1 h (emisión 2026-12-28T03:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 21.8 h (emisión 2026-12-28T03:00:00 ART)"
     },
     {
       "nivel": "INFO",
@@ -61,7 +61,7 @@
     {
       "nivel": "INFO",
       "fuente": "Emisión capa",
-      "mensaje": "2 emisiones en las últimas 24 h (esperadas ~24)"
+      "mensaje": "1 emisiones en las últimas 24 h (esperadas ~24)"
     }
   ]
 }
