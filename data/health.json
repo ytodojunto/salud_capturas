@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-12-31T17:29:22.977925+00:00",
+  "generado_en": "2027-01-01T02:06:20.508438+00:00",
   "fails": 15,
   "warns": 1,
   "detalle": [
     {
       "nivel": "OK",
       "fuente": "SHN pronóstico",
-      "mensaje": "última captura hace 0.6 h (242 snapshots)"
+      "mensaje": "última captura hace 0.3 h (243 snapshots)"
     },
     {
       "nivel": "WARN",
@@ -21,82 +21,82 @@
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "última captura hace 88.4 h (251 snapshots)"
+      "mensaje": "última captura hace 97.0 h (251 snapshots)"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "Atalaya: última observación hace 88 h"
+      "mensaje": "Atalaya: última observación hace 97 h"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "Buenos Aires: última observación hace 88 h"
+      "mensaje": "Buenos Aires: última observación hace 97 h"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "La Plata: última observación hace 88 h"
+      "mensaje": "La Plata: última observación hace 97 h"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "Mar del Plata: última observación hace 88 h"
+      "mensaje": "Mar del Plata: última observación hace 97 h"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "Martín García: última observación hace 88 h"
+      "mensaje": "Martín García: última observación hace 97 h"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "Oyarvide: última observación hace 89 h"
+      "mensaje": "Oyarvide: última observación hace 97 h"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "Pilote Norden: última observación hace 89 h"
+      "mensaje": "Pilote Norden: última observación hace 97 h"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "Puerto Belgrano: última observación hace 88 h"
+      "mensaje": "Puerto Belgrano: última observación hace 97 h"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "Punta Loyola: última observación hace 88 h"
+      "mensaje": "Punta Loyola: última observación hace 97 h"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "San Antonio Este: última observación hace 88 h"
+      "mensaje": "San Antonio Este: última observación hace 97 h"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "San Clemente: última observación hace 89 h"
+      "mensaje": "San Clemente: última observación hace 97 h"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "San Fernando: última observación hace 88 h"
+      "mensaje": "San Fernando: última observación hace 97 h"
     },
     {
       "nivel": "FAIL",
       "fuente": "SHN alturas",
-      "mensaje": "Ushuaia: última observación hace 88 h"
+      "mensaje": "Ushuaia: última observación hace 97 h"
     },
     {
       "nivel": "INFO",
       "fuente": "SHN alturas",
-      "mensaje": "observación más reciente hace 88.5 h"
+      "mensaje": "observación más reciente hace 97.1 h"
     },
     {
       "nivel": "OK",
       "fuente": "Viento SMN",
-      "mensaje": "ciclo completo más nuevo: 31/12 12z, init hace 5.5 h"
+      "mensaje": "ciclo completo más nuevo: 31/12 18z, init hace 8.1 h"
     },
     {
       "nivel": "OK",
@@ -106,17 +106,17 @@
     {
       "nivel": "OK",
       "fuente": "CARP",
-      "mensaje": "norden_tide: último dato hace 0.7 días"
+      "mensaje": "norden_tide: último dato hace 1.1 días"
     },
     {
       "nivel": "OK",
       "fuente": "INA",
-      "mensaje": "comparacion.json generado hace 20.6 h (241 snapshots)"
+      "mensaje": "comparacion.json generado hace 5.1 h (244 snapshots)"
     },
     {
       "nivel": "FAIL",
       "fuente": "Emisión capa",
-      "mensaje": "pronostico_actual.json generado hace 83.3 h (emisión 2026-12-28T03:00:00 ART)"
+      "mensaje": "pronostico_actual.json generado hace 92.0 h (emisión 2026-12-28T03:00:00 ART)"
     },
     {
       "nivel": "INFO",
